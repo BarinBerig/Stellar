@@ -244,3 +244,18 @@ Built with passion and caffeine.
 ```
 
 Join them! Start with a [good first issue](https://github.com/BarinBerig/Stellar/issues?q=label%3A%22good+first+issue%22).
+
+
+## Acknowledgements
+
+This project would not exist without the help of many people:
+
+- All contributors who submitted PRs and issues ❤️
+- [Spring Boot](https://spring.io/projects/spring-boot) — for the framework
+- [Flyway](https://flywaydb.org/) — for database migrations
+- The open source community — for inspiration
+
+### Top Contributors
+[![Contributors](https://img.shields.io/badge/contributors-42-blue.svg)](https://github.com/BarinBerig/Stellar/graphs/contributors)
+
+Thanks also to our [sponsors and backers](#sponsors)! 💜
